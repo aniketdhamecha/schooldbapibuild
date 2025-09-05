@@ -18,7 +18,7 @@ const pool = new Pool({
   },
 });
 
-// ✅ Test connection with a safe query
+
 (async () => {
   try {
     const client = await pool.connect();
@@ -31,3 +31,4 @@ const pool = new Pool({
 })();
 
 export default pool;
+
