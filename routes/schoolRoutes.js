@@ -4,7 +4,7 @@ import pool from "../db.js";
 
 const router = express.Router();
 
-// Utility function to calculate distance in meters using Haversine formula
+// calculate distance 
 function haversineMeters(lat1, lon1, lat2, lon2) {
   const toRad = deg => (deg * Math.PI) / 180;
   const R = 6371000; // meters (Earth radius)
@@ -19,9 +19,9 @@ function haversineMeters(lat1, lon1, lat2, lon2) {
   return R * 2 * Math.asin(Math.sqrt(a));
 }
 
-// =============================
+
 // POST /api/addSchool
-// =============================
+
 router.post(
   "/addSchool",
   [
@@ -54,9 +54,9 @@ router.post(
   }
 );
 
-// =============================
+
 // GET /api/listSchools
-// =============================
+
 router.get(
   "/listSchools",
   [
@@ -102,3 +102,4 @@ router.get(
 );
 
 export default router;
+
